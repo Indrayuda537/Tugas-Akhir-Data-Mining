@@ -1,0 +1,4 @@
+tingkat_risiko,jumlah_wilayah,benar_miskin,proporsi_miskin_sebenarnya,tindakan_disarankan
+1 Tinggi,29,16,0.552,Verifikasi lapangan dan prioritas intervensi
+2 Sedang,9,0,0.0,"Pantau, kumpulkan data terbaru"
+3 Rendah,91,0,0.0,Pemantauan rutin
