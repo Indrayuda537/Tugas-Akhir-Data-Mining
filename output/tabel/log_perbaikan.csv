@@ -1,0 +1,5 @@
+versi,perubahan,metrik,nilai,keputusan
+v0,"Random Forest + Bobot kelas, ambang 0,5",F1 CV,0.605,titik awal
+x1,Tambah P0 sebagai fitur,F1 CV,0.926,"DITOLAK: kebocoran label, skor tinggi tetapi tidak berguna"
+v1,"Nilai 0 pada sanitasi/air dianggap hilang, diimputasi median di dalam Pipeline",F1 CV,0.603,"ditolak: perbaikan <= 0,01"
+v2,"Ambang keputusan disetel (OOF), kandidat 0.33",F1 OOF (5-fold),0.617,"diterima (pembanding ambang 0,50: 0.588)"
