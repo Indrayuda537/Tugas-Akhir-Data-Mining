@@ -1,0 +1,4 @@
+metrik,nilai,CI95_bawah,CI95_atas,kriteria,memenuhi
+recall kelas miskin,1.0,1.0,1.0,0.7,ya
+precision kelas miskin,0.552,0.36,0.722,0.5,ya
+f1 kelas miskin,0.711,0.529,0.839,-,-
